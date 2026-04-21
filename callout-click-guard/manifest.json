@@ -1,0 +1,9 @@
+{
+  "id": "callout-click-guard",
+  "name": "Callout Click Guard",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Prevents accidental Live Preview callout source editing unless the callout code button is clicked.",
+  "author": "local",
+  "isDesktopOnly": false
+}
